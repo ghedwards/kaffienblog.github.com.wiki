@@ -1,1 +1,1 @@
-[[wiki|internal-ref]]
+[[wiki|]]
